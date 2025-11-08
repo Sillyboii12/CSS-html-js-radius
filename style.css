@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #f7daaf;
+
+}
+
+#div, button, p {
+  margin: 5px 0;
+}
+
+#main {
+    background-color: rgb(252, 201, 140);
+    border: 2px solid black;
+    padding: 50px;
+    box-shadow: 10px 10px 20px;
+}
